@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+*.zip
+/.harness-local/
+/tasks/
+/knowledge/
+/profile.md
+/proposals.md
+/settings.json
+/local/
