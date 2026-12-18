@@ -1,6 +1,13 @@
 # <group> / <repository>
 Responsibility and entry points:
-Verified contract and version:
-Source and last verified revision/date:
-Build and test commands:
+
+## <verified fact or dependency>
+Producer, consumer and symbol:
+Direction, parameters, constraints:
+Observed version and availability (local, published or integrated):
+Evidence, revision and verification date:
 When to recheck:
+
+## Verified project checks
+Working directory, command and prerequisites:
+Evidence and date:

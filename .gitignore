@@ -15,3 +15,7 @@ __pycache__/
 /proposals.md
 /settings.json
 /local/
+/harness-tools.json
+/work.md
+/proposals/
+*.bak

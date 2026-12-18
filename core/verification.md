@@ -39,3 +39,7 @@ Never delete meaningful assertions, accept snapshots blindly, use unrelated supp
 ## Report accurately
 
 For each material check keep its command, module, latest result and limitation. Use passed, failed, blocked or not run. Distinguish an attempted failure from an unavailable prerequisite. Give a remaining manual check as precondition, action and expected outcome. Local compilation does not verify a deployment. Leave shared-environment publication and manual endpoint testing to the developer.
+
+## Local check runner
+
+Where permitted use the installed helper in continuity.md with arguments such as `verify --dir ui assemble vitest lint` or `verify gradle-test gradle-build`. Inspect the planned commands and trusted repository scripts first. Add `--run` to execute applicable checks. Never treat planned as passed. Read test counts and skipped tasks in the actual output. Inspect failures even on a partial run. The runner reports process exits only. Use the terminal directly for other checks, unavailable helpers and focused tests.

@@ -22,7 +22,7 @@ for client in ("gigacode", "codex"):
         run("--apply")
         config = home / ("." + client)
         skills = (config if client == "gigacode" else home / ".agents") / "skills"
-        assert set(p.name for p in skills.iterdir()) == {"research", "spec", "implement", "feedback"}
+        assert set(p.name for p in skills.iterdir()) == {"dev", "research", "spec", "implement", "feedback"}
         for path in skills.iterdir():
             assert (path / "SKILL.md").read_bytes() == (root / "skills" / path.name / "SKILL.md").read_bytes()
         assert len(list((config / "agents").glob("harness_*"))) == 2

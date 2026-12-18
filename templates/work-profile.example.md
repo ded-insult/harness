@@ -1,9 +1,11 @@
-# Example of a private work profile
-Use only approved internal tools and models. Copy the relevant rules to your local profile. Keep concrete names, hosts and credentials out of Git. Do not put credentials in the profile.
-- Related repository group: fill locally.
-- Tickets arrive as text. For unavailable screenshots ask for the behavior and layout details that matter.
-- Check wrapper contracts against installed sources and the designated UI tool. Use the architecture tool for module boundaries. Prefer the configured cross-repository lookup for source. Verify revisions.
-- Use the existing PostgreSQL skill for authorized read-only test-data queries only.
-- UI: check package scripts in the UI directory. Candidates are pnpm assemble, pnpm exec vitest run and pnpm lint. Use an existing compatible runtime. Test interactions and arguments. Manual checks may use pnpm start.
-- JVM: prefer the repository's Gradle wrapper with test and, if applicable, build. Follow the local integration fixtures. Do not use @MockitoBean.
-- Reuse the current worktree. Leave snapshot publishing, endpoint checks on the shared test stand and all remote changes to the developer.
+# Work conventions
+
+Use only approved internal tools and models. No external network or external models. Keep internal identifiers, server configuration and task state outside public Git. Accept pasted tickets. For unreadable screenshots ask about the missing behavior only.
+
+Inspect the actual session tools and local profile. Use approved UI MCP for wrapper APIs and architecture MCP for module boundaries. Prefer the designated cross-repository reader to old clones. Check the revision. Do not unpack libraries or assume an upstream public API. If a worker cannot use the tool, the parent supplies verified facts.
+
+Use the existing PostgreSQL skill only for approved read-only test queries. Do not save raw data. Scope PR review to reading the user's Bitbucket threads and preparing changes.
+
+In the UI directory inspect scripts, existing runtime and test configuration. Check assemble, Vitest interactions and arguments, and lint where applicable. Use pnpm start for manual verification when needed. For JVM use Gradle integration fixtures and the relevant test and build tasks. Do not use @MockitoBean. Add meaningful tests for new behavior and update affected tests. Report any missing coverage.
+
+Reuse the active worktree. Commit, push, PR publication, replies, resolve, merge, snapshots, stand checks and deployments belong to the developer.

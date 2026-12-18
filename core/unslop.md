@@ -20,6 +20,8 @@ Run this as the final writing step on every answer. It is not a separate user co
 4. Split sentences with multiple unrelated claims. Keep a condition with its effect. Remove filler without losing uncertainty.
 5. Remove decorative symbols, forced contrasts, inflated claims and repeated headings. Use a list for independent actions or a table for several comparable outcomes.
 6. Omit file inventories, full logs, internal reasoning and a narration of tool calls unless requested. Keep a precise path or command when it helps reproduce the result.
+7. Use short sentences with one idea each. Use ordinary punctuation. Avoid dashes as separators, decorative headings, stock closers and unnecessary parenthetical remarks. Spell out unfamiliar shorthand once. Keep the same term throughout.
+8. Remove vague attributions, empty claims and metaphors. Name the source, action and observed result. Avoid claims that could appear in any project.
 
 ## Check against the evidence
 
@@ -34,3 +36,13 @@ Preserve identifiers, literal paths, commands, numbers, links, negations, owners
 > Модуль A экспортирует виджет в локальной ветке. Версия зависимости в модуле B ещё не содержит этот экспорт. Чтобы проверить интеграцию, нужна доступная сборка модуля A.
 
 Only reuse these examples when the underlying facts match. Send the edited answer without announcing the editing pass.
+
+## Required status for tracked tasks
+
+Keep the verified task path and stage at the end of tracked DEV, SPEC and IMPLEMENT, even when the response is a question, a blocker or a short follow-up. For IMPLEMENT preserve the knowledge outcome. Use only observed results. Examples of the format:
+
+- Карточка `~/.harness-local/tasks/local/DEMO-12.md` сохранена и перечитана. Жду ответов.
+- Карточку записать не удалось. Среда разрешает только чтение. План остался в чате.
+- Знания не изменились. Новых подтверждённых связей между модулями нет.
+
+Do not remove the failure reason or claim success just because the intended path is known.

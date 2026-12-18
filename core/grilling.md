@@ -38,3 +38,14 @@ For conditional behavior keep the relevant matrix columns only.
 ## Close the interview
 
 Reconcile corrections, flag contradictions with evidence and update only the affected decisions. If the user asks to stop discussing, proceed with confirmed scope and explicit safe assumptions. Do not invent missing permissions or irreversible choices. When remaining unknowns do not affect implementation, present the plan once.
+
+## Completion check for every SPEC
+
+Do the interview analysis even if the answer is no further questions. For each applicable area distinguish a source-backed answer from a user decision, a proposed default and an unresolved issue. Record the material results. Do not send an exhaustive internal checklist to the user.
+
+- Who sees the container, who can perform each action, and when?
+- Which value is mandatory, where does it come from, and what happens if absent?
+- What triggers each request or effect? Which failure changes the visible state?
+- Which module owns each contract? How can the user tell the change works?
+
+If a missing choice changes behavior, save it in the active SPEC record before asking. On a plain reply, continue SPEC and update that same record. Answers alone never start implementation. With no material uncertainty, cite the decisions already supported by evidence and present the plan. Preserve the task status line even when asking a single question.

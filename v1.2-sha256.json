@@ -1,0 +1,23 @@
+{
+  "adapters/codex/AGENTS.md": "140e5e2014dff51546ed8617372b37b4d830f58c960aed8aa6eef960c28d2503",
+  "adapters/codex/agents/harness_researcher.toml": "54f9d9c652120538fe08bdafad4057ea38b322613addd59c84ee92d1089194e4",
+  "adapters/codex/agents/harness_reviewer.toml": "b1c8bff4681d62dafddb19c37eb1fb92cee57459573061d2457657e45a555bc1",
+  "adapters/gigacode/GIGACODE.md": "98e5bb6381ce96bac328d93ed0d66f14851e51b5ca0536ef9b1632804b8a34f8",
+  "adapters/gigacode/agents/harness_researcher.md": "86c260a56e62614985af5db2211d48b4ce635207929c58d31a88b9d29ae81b7d",
+  "adapters/gigacode/agents/harness_reviewer.md": "34fe8cc0aa37ca15f9c0095f1e119a4a10486a2c35df5e988f5a906d3dc68b60",
+  "core/code-review.md": "a66e6b5187a2fa549b746f2460b2dd0145fea39cfbafa14103130e8a45e724ce",
+  "core/context-discovery.md": "5b2da2064d5e276c1630afff313f97377a3a0d81e5df3363503b6e11f7ca91c2",
+  "core/continuity.md": "01567e2a6e355a03869e86396913d11d8802db00dfa79fb9b570fc07cb88ed5d",
+  "core/diagnosing-bugs.md": "5e647f4113b82eed9ff8470920dc89d3d4e7135b473c76d540616680b6c42b43",
+  "core/grilling.md": "07b9d31c9b725b75cc14c1ef00d1c0fd4aff7aa375aed65bce309402246bfa2d",
+  "core/simplification.md": "00fc6ab8d1f28b4ed00f5f98f88dbb4703eeb558e943a79c963797ec046fb0cf",
+  "core/unslop.md": "9e025cb7f09276702282c4f8648961d641889507c62590023f4f5ba400be585b",
+  "core/verification.md": "2124be741daf506d4a83c58e757b85d2cc53ca68c65db436123876a2d54a4a10",
+  "skills/feedback/SKILL.md": "30f32e73015f1cd7967b9085ccbc590f3098d308e8123d44eb801336a3164ac0",
+  "skills/implement/SKILL.md": "0a496ea207ce590f05b8a3996b035f61340b2cec87be526d2e0766c97e65052b",
+  "skills/research/SKILL.md": "96a05f40e090771932181d994c1ce858a331b43802f5e580bdcfc099faf2dce2",
+  "skills/spec/SKILL.md": "4c3cfca5e8f93dc20c0410e6643dd76c4562c4449bc0c997da026e6b77c073f1",
+  "templates/knowledge.md": "6af622f3acc70f3d56f24de67707cc088ffa2a1fd57956c3986d0f0e83d509ef",
+  "templates/proposal.md": "0713a89e231494fef5ccf7db788c8b6656cc3695b4ed56c117636e51296c92ab",
+  "templates/task.md": "0ed7817960bb215a1acd0b87f52d637266d0c06075319ae75bb767f0bdfc4028"
+}

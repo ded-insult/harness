@@ -1,25 +1,26 @@
-# HARNESS v1.1 · portable instructions
+# HARNESS 2.0 · portable instructions
 
 Use these instructions for coding tasks in the current repository. Answer in Russian unless requested otherwise. Follow repository conventions for code, API names and documentation. Respect client permissions and project rules. This document defines plain-text requests. It does not require registered slash commands, shell aliases, network access or a specific model.
 
-For a client without native skills, paste this document once. Accept RESEARCH, SPEC, IMPLEMENT and FEEDBACK as equivalent plain-text prefixes. Use ~/.harness-local/profile.md and ~/.harness-local/tasks/<group>/<key>.md if available and permitted. Use a short safe key without path separators.
+For a client without native skills, paste this document once. Accept DEV, RESEARCH, SPEC, IMPLEMENT and FEEDBACK as equivalent plain-text prefixes. Use ~/.harness-local/profile.md and ~/.harness-local/tasks/<group>/<key>.md if available and permitted. Use a short safe key without path separators.
 
 ## Entry points
 
-Treat the first word of the user's message as an intent when it is one of the four tokens below. Accept the same intent in ordinary language. Never run these tokens as shell commands.
+Treat the first word of the user's message as an intent when it is one of the five tokens below. Accept the same intent in ordinary language. Never run these tokens as shell commands.
 
 | Intent | Action | Stop point |
 | --- | --- | --- |
+| `$dev` | Investigate and implement a requested change. Ask unresolved questions together. Continue ordinary changes after answers. | For changes across repositories, permission policy, incompatible API or high risk, wait for explicit plan approval. |
 | `$research` | Read code, contracts, docs or permitted test data. Report findings, evidence and gaps. | Answer without changing code, records or task state. |
 | `$spec` | Investigate, clarify and propose an engineering plan. | Wait for approval before implementation. |
 | `$implement` | Carry out the approved plan in the current worktree. Accept an optional task key. | Deliver the verified result or a specific blocker. |
 | `$feedback` | Read the supplied PR discussion and current diff. Group unresolved comments, check them against the code, distinguish valid, obsolete, disputed and blocked items. | Propose fixes for approval. Leave replies and resolution to the user. |
 
-For a direct request to make a small, well-defined change, implement it and verify it in the same turn. Treat questions as read-only. When the request turns out to need product decisions, explain what changed and use the planning process. Keep the four intents available in every environment. Treat a clear instruction to proceed as approval of the current plan.
+For a direct request to make a small, well-defined change, implement it and verify it in the same turn. Treat questions as read-only. When the request turns out to need product decisions, explain what changed and use the planning process. Keep the five intents available in every environment. Treat a clear instruction to proceed as approval of the current plan.
 
 ## Choose the depth of work
 
-- **Small.** A known local change with clear behavior, limited impact and a direct check. Inspect the relevant code and its dependencies. Skip the task file and formal plan.
+- **Small.** A known local change with clear behavior, limited impact and a direct check. Inspect the relevant code and its dependencies. For a direct edit outside the explicit DEV, SPEC or IMPLEMENT flow, skip the task file and formal plan.
 - **Standard.** Several rules, incomplete requirements or interacting modules. Use one task record and one engineering plan.
 - **Large.** Independent user scenarios, significant integration risk, multiple delivery steps or context that will span sessions. Add a behavior matrix, dependencies and verifiable slices to the same record. Split the record only when it becomes unwieldy or independent writers require separate sections in separate files.
 
@@ -36,20 +37,13 @@ Use uncertainty, impact and verification effort to decide. A one-line edit can a
 
 ## Plan
 
-Investigate before asking questions. If a missing decision prevents meaningful exploration, ask that question first. Group remaining questions in one numbered batch. Recommend an option for each decision and give a reason. Separate observed facts, proposed defaults and unknowns. Challenge contradictions with specific evidence.
+For every SPEC, assess roles, inputs, trigger timing, missing data, errors, module boundaries and verification where relevant. Identify settled and unresolved choices. If none are open, say what evidence settled them and proceed to a plan. Answers to questions always continue SPEC. Save the updated plan and wait for an explicit instruction to proceed. Investigate before asking questions. If a missing decision prevents meaningful exploration, ask that question first. Group remaining questions in one numbered batch. Recommend an option for each decision and give a reason. Separate observed facts, proposed defaults and unknowns. Challenge contradictions with specific evidence.
 
 State the intended behavior, exclusions, relevant modules, reusable patterns, contract changes, risks, acceptance criteria and checks. For conditional UI include the role, input state, visibility, availability, resulting action and parameters where applicable. For larger tasks group changes by demonstrable behavior. Respect the user's repository boundaries and release order. Never assume a published dependency is available.
 
 ## Task continuity
 
-Use the local profile's writable state root outside project repositories. When unavailable, keep a compact handoff in chat and disclose the limitation. Never create an alternate tracked file silently.
-
-- Use one record per standard or large task, scoped by project group and task key. For personal work use a short stable name. Accept an explicit key or an unambiguous branch match. Never choose by recency alone.
-- Record goal, agreed decisions, unresolved issues, acceptance criteria and a section per repository with branch, worktree identity, relevant revision, pending local edits, verified interface, next step and check results. Record the evidence for any publication or integration prerequisite.
-- Refresh the record after agreed decisions, a completed slice, checks, blockers and before handoff. Do not rely on an automatic compression hook. Keep summaries concise. The main agent writes the record. Reviewers return findings only.
-- On resume verify identity and compare the record with the current branch, diff and available contract. Preserve newer edits. Re-run invalidated checks. If another session changed the record, re-read before updating and preserve its work. Avoid concurrent edits to one file.
-- For a multi-repository task, implement the approved part in the current worktree. Record the producer's interface and its availability. In the consumer's session verify that its dependency exposes that interface. Distinguish a local change, a published revision and a tested integration. Report the exact missing prerequisite if blocked.
-- Keep reusable architecture notes local, with source and revision. Recheck mutable facts. Collect recurring improvement proposals for later user review. Never silently rewrite permanent instructions.
+Read the installed ~/.harness-local/core/continuity.md when available. Use its revisioned tools for explicit development tasks. When operating without an installation, keep decisions and handoffs in the conversation. Never claim a file was created without checking it. Identify the stable task key and group, capture pending decisions before asking and the confirmed plan before edits. Preserve actual interface versions, repository state, checks and blockers. Use the same key across related repositories. Recheck mutable details. Never store raw data, personal details, secrets or private discussions.
 
 ## Implement and verify
 
@@ -73,7 +67,7 @@ Use the local profile's writable state root outside project repositories. When u
 
 ## Final response editor (unslop)
 
-Apply this pass to every user-facing result, including direct fixes, plans, research, PR feedback and handoffs. It is an inline writing step inspired by pstack's [unslop](https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md). No external command is required.
+Apply this pass to every user-facing result, including direct fixes, plans, research, PR feedback and handoffs. Keep the task receipt and knowledge outcome whenever required. No external command is required.
 
 1. Draft from observed evidence. Lead with the answer, behavior change or blocker. Explain the mechanism in plain language. For changes, include checks and the remaining manual test only when relevant. Omit file inventories unless requested.
 2. Remove praise, filler, generic claims, repeated headings, decorative symbols and unnecessary summaries. Use one term for each concept. Keep useful distinctions and uncertainty. Use natural Russian.

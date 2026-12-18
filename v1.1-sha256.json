@@ -1,0 +1,18 @@
+{
+  "adapters/codex/AGENTS.md": "5a4ccc553ceb407187612bfe7da4be2df0655e344c696bdc6d5584e2add5277a",
+  "adapters/gigacode/GIGACODE.md": "3ca9d12ce8b497a2cdfacda452105f8d4911a92eb67e3acaf336f4547030dee0",
+  "core/code-review.md": "a66e6b5187a2fa549b746f2460b2dd0145fea39cfbafa14103130e8a45e724ce",
+  "core/context-discovery.md": "5b2da2064d5e276c1630afff313f97377a3a0d81e5df3363503b6e11f7ca91c2",
+  "core/continuity.md": "69244188751f774c90e14f87ce13451ad150ef4f5f072591453284d7c8ad2114",
+  "core/diagnosing-bugs.md": "5e647f4113b82eed9ff8470920dc89d3d4e7135b473c76d540616680b6c42b43",
+  "core/grilling.md": "9e26006e7572540ddfc7b8d001639242e7ad7312545e5caf9b8f5836b3144e85",
+  "core/simplification.md": "00fc6ab8d1f28b4ed00f5f98f88dbb4703eeb558e943a79c963797ec046fb0cf",
+  "core/unslop.md": "a2f9929ae0e88c8d11118d691848da2d8f1048662ec0668444922ec7d564bd7f",
+  "core/verification.md": "2124be741daf506d4a83c58e757b85d2cc53ca68c65db436123876a2d54a4a10",
+  "skills/feedback/SKILL.md": "30f32e73015f1cd7967b9085ccbc590f3098d308e8123d44eb801336a3164ac0",
+  "skills/implement/SKILL.md": "2bd0283e933b87f5cc968c90acd2067a501e8bcbea33991001bc38146bdba604",
+  "skills/research/SKILL.md": "96a05f40e090771932181d994c1ce858a331b43802f5e580bdcfc099faf2dce2",
+  "skills/spec/SKILL.md": "09d7f6cedeef1a0a38b8b7fc35b730fd877404536f29c64994ebfbe003a3f33e",
+  "templates/task.md": "691afee4ae884f9c3d9c418677afb385f457d81e6dee425c546c4cfca8a93145",
+  "templates/knowledge.md": "9557319aef0ad7fe2c333f113aea3a14b53c69ea6e5337b5fede69e78b2499d1"
+}

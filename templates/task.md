@@ -1,8 +1,9 @@
 # <group> / <key>
-Status: draft | agreed | in progress | blocked | verified locally | handed off
-Goal and limits:
+Status: questions | approval | working | partial | blocked | verified | handoff
+Goal and exclusions:
+Confirmed facts and sources:
 Agreed decisions:
-Unresolved questions:
+Open questions and proposed defaults:
 Acceptance checks:
 Order of delivery:
 
